@@ -1,0 +1,146 @@
+2026/07/02 00:00:10 wazuh-agent: INFO: Starting new log after rotation.
+2026/07/02 00:00:17 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:00:17 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:00:17 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:00:19 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:00:29 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:00:31 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:00:41 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:00:43 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:00:53 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:00:55 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:01:05 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:01:07 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:01:07 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:01:09 wazuh-agent: ERROR: (1208): Unable to connect to enrollment service at '[192.168.29.128]:1515'
+2026/07/02 00:01:19 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:01:19 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:01:19 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:01:21 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:01:31 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:01:33 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:01:44 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:01:46 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:01:56 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:01:58 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:02:08 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:02:10 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:02:10 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:02:12 wazuh-agent: ERROR: (1208): Unable to connect to enrollment service at '[192.168.29.128]:1515'
+2026/07/02 00:02:22 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:02:22 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:02:22 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:02:24 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:02:34 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:02:36 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:02:46 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:02:48 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:02:58 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:03:00 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:03:10 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:03:12 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:03:12 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:03:14 wazuh-agent: ERROR: (1208): Unable to connect to enrollment service at '[192.168.29.128]:1515'
+2026/07/02 00:03:24 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:03:24 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:03:24 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:03:26 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:03:36 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:03:38 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:03:48 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:03:50 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:04:00 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:04:02 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:04:12 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:04:14 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:04:14 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:04:16 wazuh-agent: ERROR: (1208): Unable to connect to enrollment service at '[192.168.29.128]:1515'
+2026/07/02 00:04:26 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:04:26 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:04:26 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:04:28 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:04:38 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:04:41 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:04:51 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:04:53 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:05:03 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:05:05 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:05:15 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:05:17 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:05:17 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:05:19 wazuh-agent: ERROR: (1208): Unable to connect to enrollment service at '[192.168.29.128]:1515'
+2026/07/02 00:05:29 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:05:29 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:05:29 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:05:31 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:05:41 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:05:43 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:05:53 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:05:55 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:06:05 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:06:07 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:06:17 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:06:19 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'No connection could be made because the target machine actively refused it.'.
+2026/07/02 00:06:19 wazuh-agent: INFO: Requesting a key from server: 192.168.29.128
+2026/07/02 00:06:20 wazuh-agent: INFO: No authentication password provided
+2026/07/02 00:06:20 wazuh-agent: INFO: Using agent name as: WIN11-SOC
+2026/07/02 00:06:20 wazuh-agent: INFO: Waiting for server reply
+2026/07/02 00:06:21 wazuh-agent: ERROR: Duplicate agent name: WIN11-SOC. Unable to add agent (from manager)
+2026/07/02 00:06:31 wazuh-agent: WARNING: (4101): Waiting for server reply (not started). Tried: '192.168.29.128'. Ensure that the manager version is 'v4.14.5' or higher.
+2026/07/02 00:06:31 wazuh-agent: WARNING: Unable to connect to any server.
+2026/07/02 00:06:31 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:06:31 wazuh-agent: INFO: (4102): Connected to the server ([192.168.29.128]:1514/tcp).
+2026/07/02 00:06:31 wazuh-agent: INFO: Server responded. Releasing lock.
+2026/07/02 00:06:34 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 00:06:35 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 00:06:35 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 00:06:36 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 00:53:37 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 00:54:09 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 01:54:10 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 01:54:45 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 02:54:47 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 02:55:37 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 03:55:38 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 03:56:31 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 04:56:33 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 04:57:34 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 05:57:35 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 05:58:43 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 11:11:54 wazuh-agent: WARNING: Server unavailable. Setting lock.
+2026/07/02 11:11:55 sca: INFO: Starting Security Configuration Assessment scan.
+2026/07/02 11:11:55 rootcheck: INFO: Starting rootcheck scan.
+2026/07/02 11:11:56 wazuh-agent: WARNING: (1218): Unable to send message to 'server': An existing connection was forcibly closed by the remote host.
+2026/07/02 11:11:57 wazuh-agent: INFO: Closing connection to server ([192.168.29.128]:1514/tcp).
+2026/07/02 11:11:57 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 11:11:57 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 11:11:58 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 11:11:59 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 11:11:57 wazuh-agent: INFO: (6008): File integrity monitoring scan started.
+2026/07/02 11:12:00 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 11:12:02 wazuh-agent: ERROR: (1216): Unable to connect to '[192.168.29.128]:1514/tcp': 'A socket operation was attempted to an unreachable host.'.
+2026/07/02 11:12:03 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 11:12:05 sca: INFO: Starting evaluation of policy: 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/07/02 11:12:14 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 11:12:14 wazuh-agent: INFO: (4102): Connected to the server ([192.168.29.128]:1514/tcp).
+2026/07/02 11:12:14 wazuh-agent: INFO: Server responded. Releasing lock.
+2026/07/02 11:12:15 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 11:12:15 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 11:12:19 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 11:12:19 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 11:12:19 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 11:12:41 rootcheck: INFO: Ending rootcheck scan.
+2026/07/02 11:13:13 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 11:15:12 wazuh-agent: INFO: (6009): File integrity monitoring scan ended.
+2026/07/02 11:15:22 sca: INFO: Evaluation finished for policy 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/07/02 11:15:22 sca: INFO: Security Configuration Assessment scan finished. Duration: 206 seconds.
+2026/07/02 11:15:53 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/07/02 12:01:15 wazuh-agent: WARNING: Server unavailable. Setting lock.
+2026/07/02 12:01:16 wazuh-agent: INFO: Closing connection to server ([192.168.29.128]:1514/tcp).
+2026/07/02 12:01:16 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/07/02 12:01:17 wazuh-agent: INFO: Trying to connect to server ([192.168.29.128]:1514/tcp).
+2026/07/02 12:01:17 wazuh-agent: INFO: (4102): Connected to the server ([192.168.29.128]:1514/tcp).
+2026/07/02 12:01:17 wazuh-agent: INFO: Server responded. Releasing lock.
+2026/07/02 12:01:21 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/07/02 12:26:45 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/07/02 12:27:52 wazuh-modulesd:syscollector: INFO: Evaluation finished.

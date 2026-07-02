@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+
+import json
+import sys
+import requests
+
+TOKEN = "secret:)"
+CHAT_ID = "no:)"
+
+with open(sys.argv[1], "r") as f:
+    alert = json.load(f)
+
+rule = alert.get("rule", {})
+agent = alert.get("agent", {})
+
+msg = f"""🚨 WAZUH ALERT
+
+🔥 Rule:
+{rule.get("description","N/A")}
+
+📈 Level:
+{rule.get("level","N/A")}
+
+💻 Agent:
+{agent.get("name","N/A")}
+
+🆔 Rule ID:
+{rule.get("id","N/A")}
+"""
+
+if "mitre" in rule:
+    msg += "\n🎯 MITRE:\n"
+    msg += ", ".join(rule["mitre"].get("id", []))
+
+if "data" in alert:
+    data = alert["data"]
+    ip = (
+        data.get("srcip")
+        or data.get("src_ip")
+        or data.get("ip")
+    )
+
+    if ip:
+        msg += f"\n\n🌐 IP:\n{ip}"
+
+requests.post(
+    f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+    data={
+        "chat_id": CHAT_ID,
+        "text": msg
+    },
+    timeout=10
+)
